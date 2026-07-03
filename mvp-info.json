@@ -1,0 +1,19 @@
+{
+  "name": "X-Ride Dispatcher Dashboard",
+  "slug": "x-ride-dispatcher-dashboard",
+  "created_at": "2026-07-03T15:23:28.976Z",
+  "stack": {
+    "frontend": "React + Vite + Tailwind CSS",
+    "backend": "Node.js + Express",
+    "database": "SQLite",
+    "testing": "Playwright",
+    "deployment": "Render"
+  },
+  "urls": {
+    "frontend_local": "http://localhost:5173",
+    "backend_local": "http://localhost:3001",
+    "frontend_prod": "https://x-ride-dispatcher-dashboard-web.onrender.com",
+    "backend_prod": "https://x-ride-dispatcher-dashboard-api.onrender.com"
+  },
+  "status": "scaffolded"
+}
